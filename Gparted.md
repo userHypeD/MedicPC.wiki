@@ -2,4 +2,4 @@
 
 
 
-![](https://disk.yandex.ru/i/pp8ICWIlg9ajzw)
+![](https://disk.yandex.ru/client/disk/Gparted?idApp=client&dialog=slider&idDialog=%2Fdisk%2FGparted%2F1.jpg)
