@@ -1,3 +1,3 @@
-# Добавить в / корень памяти с помощью [Gparted](https://disk.yandex.ru/d/t4I6egOYAgeG4g)
+# Разбить диск с помощью [Gparted](https://disk.yandex.ru/d/t4I6egOYAgeG4g)
 
 
